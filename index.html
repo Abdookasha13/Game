@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <div class="start-game">
+        <h2>CHoose Your Character</h2>
+        <div class="characters">
+            <div class="character-img" onclick="selectCharacter(this)">
+                <img src="./resources/robot-walking.gif" class="character">
+            </div>
+            <div class="character-img" onclick="selectCharacter(this)">
+                <img src="./resources/musica-walking.gif" class="character">
+            </div>
+            <div class="character-img" onclick="selectCharacter(this)">
+               <img src="./resources/player.gif" class="character active">
+            </div>        
+        </div>
+        <button class="start">Start</button>
+    </div>
+    <img src="./resources/player.gif" class="player">
+    <img src="./resources/bot.gif" class="bot">  
+    <img src="./resources/food.png" class="food">  
+    <div class="score-player">Score abdulrahman: 0</div>
+    <div class="score-bot">Score bot: 0</div>
+    <div class="end">
+        <div class="win">win!!</div>
+        <button class="restart">Restart</button>
+    </div>
+</body>
+</html>

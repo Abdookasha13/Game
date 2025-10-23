@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(./resources/garden.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+.player,
+.bot{
+    height: 120px;
+    position: absolute;
+}
+
+.food{
+    height: 50px;
+    position: absolute;
+}
+
+.player{
+    
+    top: 100px;
+    left: 100px;
+}
+
+.bot{
+    top: 300px;
+    left: 100px;
+}
+
+.score-player,
+.score-bot {
+    position: fixed;
+    font-size: 24px;
+    font-weight: bold;
+    color: #DDDFE2;
+    background: #222222;
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+
+  .score-player{
+    top: 10px;
+    left: 10px;
+  }
+
+  .score-bot{
+    top: 10px;
+    right: 10px;
+  }
+
+  .end{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    height: 0;
+    overflow: hidden;
+    transition: 0.7s;
+  }
+
+  .end::after{
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-color: #222222;
+    opacity: 0.3;
+  }
+
+  .win{
+    font-size: 50px;
+    width: fit-content;
+    height: 100px;
+    color: #DDDFE2;
+    font-weight: bold;
+    animation: win 1s ease-in-out infinite alternate;
+  }
+
+  @keyframes win {
+    from {
+    font-size: 50px;
+    color: #DDDFE2; 
+  }
+
+  to {
+    font-size: 60px;
+    color: #ffcc00; 
+  }
+  }
+
+
+  button{
+    padding: 15px 25px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .open{
+    height: 100vh;
+  }
+
+  .start-game{
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+    transition: 0.7s;
+    z-index: 100;
+    background-color: #222222;
+  }
+
+  .character{
+    height: 120px;
+    image-rendering: pixelated;
+  }
+
+  h2{
+    color: #DDDFE2;
+    font-size: 2.3rem;
+  }
+
+  .characters{
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .close{
+    height: 0;
+    overflow: hidden;
+  }
+
+  .character-img {
+  padding: 10px;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  transition:  0.4s ;
+  cursor: pointer;
+}
+
+.character-img:hover {
+  transform: scale(1.1);
+}
+
+.character-img.active {
+  border-color: #ffcc00;
+  box-shadow: 0 0 20px #ffcc00, 0 0 40px #ff6600;
+  transform: scale(1.2);
+}
